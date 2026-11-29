@@ -43,7 +43,10 @@ function fish_prompt
     # -- Zellij session/tab segment --
     set_color $seg3_fg --background $seg3_bg
     if set -q ZELLIJ_SESSION_NAME
-        set -l tab_name (zellij action current-tab-info --name)
+        # dump-layout is upstream; the focused tab is marked with focus=true
+        set -l tab_name (zellij action dump-layout 2>/dev/null \
+            | string match -r '^\s*tab .*focus=true' \
+            | string match -rg 'name="([^"]*)"')[1]
         echo -n "  $ZELLIJ_SESSION_NAME/$tab_name "
     else
         echo -n "  $(date +%H:%M) "
