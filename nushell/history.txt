@@ -277,3 +277,263 @@ ls | grep json
 cat retail_questionnaire.json
 open retail_questionnaire.json
 nvim .
+ls
+open retail_questionnaire.json
+qq
+ls
+open underwriting_criteria.csv | from csv | to json
+open underwriting_criteria.csv | to json
+open underwriting_criteria.csv | to json | save underwriting_criteria.json
+open underwriting_criteria.csv 
+open docs/underwriting_criteria.csv 
+open docs/underwriting_criteria.csv | select re
+open docs/underwriting_criteria.json | select re
+open docs/underwriting_criteria.json 
+open docs/underwriting_criteria.json | select 'Sub-Condition'
+open docs/underwriting_criteria.json | select 'Sub-Condition' | uniq
+ls
+cd docs
+nvim .
+open underwriting_criteria.csv 
+nvim .
+ls
+open underwriting_criteria.json | insert 'sub-question-uid' "" | save underwriting_criteria_1.json
+nvim .
+open underwriting_criteria_1.json
+open underwriting_criteria_1.json | select opd-exclusions
+open underwriting_criteria_1.json | select opd-exclusions | uniq
+nvim .
+open underwriting_criteria_1.json | insert 'question-uid' "" | save underwriting_criteria.json
+rm -rf underwriting_criteria.json
+open underwriting_criteria_1.json | insert 'question-uid' "" | save underwriting_criteria.json
+nvim .
+open underwriting_criteria.json | enumerate
+open underwriting_criteria.json 
+open underwriting_criteria.json | enumerate
+open underwriting_criteria.json | enumerate | each {|row| $row | save -f $"($row.id).json"}
+open underwriting_criteria.json | enumerate | each {|row| $row.item | save -f $"($row.index).json"}
+ls
+nvim source.json
+open source.json | select questions | where insurer == "MAGMA_OPD"
+open source.json | select questions
+open source.json 
+open source.json | get questions
+open source.json | get questions | where insurer == MAGMA_OPD
+open source.json | get questions | where insurer == MAGMA_OPD | to json | save source_questions.json
+rmrf source.json
+rm -rf source.json
+ls
+nvim .
+open source_questions.json 
+nvim .
+open source_questions.json 
+open source_questions.json | select uid answer_type description
+open source_questions.json | select uid answer_type description | save soures.json
+rm source_questions.json
+nvim .
+ls
+cat *.json
+cat -h
+cat --help
+paste -sd ' , ' *.json
+open *.json
+open *.json | to json | save merged.json
+nvim merged.json
+cd docs
+let sources = ./sources.json
+let sources = open ./sources.json
+let q = $sources | select uid description | rename -c {uid: question-uid, description: question-text}
+let s = $sources | select uid description | rename -c {uid: sub-question-uid, description: sub-question-text}
+open merged.json | join --left $q question-uid | join --left $s sub-question-uid | save -f merged-with-questions.json
+cd docs
+open merged-with-questions.json
+nvim .
+open merged-with-questions.json | to csv | save conditions-with-questions.csv
+open conditions-with-questions.csv
+open sources.json
+open sources.json | to csv | save sources.csv
+open retail_opd_users.csv | to json | save retail_opd_users.json
+open retail_opd_users.json 
+open retail_opd_users.json | where current_signup_stage == ACTIVATED
+open retail_opd_users.json | where current_signup_stage == ACTIVATED | to json | save retail_opd_users_activated.json
+nvim .
+open visits_31_to_90_days_ago.csv | where is_vc_lead == FALSE
+open visits_31_to_90_days_ago.csv | where is_vc_lead = FALSE
+open visits_31_to_90_days_ago.csv 
+nu
+open visits_31_to_90_days_ago.csv 
+open visits_31_to_90_days_ago.csv | select is_vc_lead
+open visits_31_to_90_days_ago.csv | where is_vc_lead == false
+open visits_31_to_90_days_ago.csv | where is_vc_lead = false
+open visits_31_to_90_days_ago.csv | where is_vc_lead == 'false'
+open visits_31_to_90_days_ago.csv | where is_vc_lead == 'false' | to csv | save visits_31_to_91_days.csv
+rm visits_31_to_90_days_ago.csv
+ls
+nvim .
+open visits_91_to_500_part* 
+nvim .
+open visits_91_to_500_part* 
+open visits_91_to_500_part* | select ic_vc_lead
+open visits_91_to_500_part* | select is_vc_lead
+open visits_91_to_500_part* | where is_vc_lead == 'false'
+open visits_91_to_500_part* 
+open visits_91_to_500_part* | where is_vc_lead == 'false' | to csv | save 91_days_and_before.csv
+open 91_days_and_before.csv | select individual_uid | uniq 
+open visits_last_30_days.csv | select individual_uid | uniq 
+ls
+nvim .
+open 91_days_and_before.csv | select individual_uid | uniq 
+open visits_31_to_91_days.csv | select individual_uid | uniq
+open visits_last_30_days.csv | select individual_uid | uniq
+nvim .
+ls
+open visits_last_30_days.csv | select individual_uid | uniq
+nvim .
+open visits_last_30_days.csv | select individual_uid | uniq
+ls
+open visits_last_30_days.csv | select account_uid | uniq
+ls
+open visits_last_30_days.csv | select account_uid | uniq 
+open visits_last_30_days.csv | uniq-by account_uid
+open visits_last_30_days.csv | uniq-by account_uid | select account_uid mobile
+open visits_last_30_days.csv | uniq-by account_uid
+open visits_last_30_days.csv | uniq-by account_uid | select account_uid phone
+open visits_31_to_91_days.csv | uniq-by account_uid | select account_uid phone
+open 91_days_and_before.csv | uniq-by account_uid | select account_uid phone
+ls
+open 91_days_and_before.csv visits_31_to_91_days.csv visits_last_30_days.csv | select account_uid | uniz
+open 91_days_and_before.csv visits_31_to_91_days.csv visits_last_30_days.csv | select account_uid | uniq
+open 91_days_and_before.csv visits_31_to_91_days.csv visits_last_30_days.csv | select account_uid | uniq | save acc_uids.txt
+open 91_days_and_before.csv visits_31_to_91_days.csv visits_last_30_days.csv | select account_uid | uniq | save acc_uids.csv
+ls
+cd docs
+l
+ls
+open 91_days_and_before.csv visits_31_to_91_days.csv visits_last_30_days.csv | combined.csv
+open 91_days_and_before.csv visits_31_to_91_days.csv visits_last_30_days.csv | save combined.csv
+ls
+nvim .
+open combined.csv | select is_infinite
+open combined.csv | where is_infinite == 'false'
+open combined.csv | where is_infinite == 'false' | where is_vc_lead == 'false'
+open combined.csv | where is_infinite == 'false' | where is_vc_lead == 'false' | select account_uid phone | save filtered.csv
+ls
+cd docs
+ls
+open combined.csv | select account_uid
+open combined.csv | select account_uid | to json | temp.json
+open combined.csv | select account_uid | to json | save temp.json
+nvim .
+rm temp.json
+open combined.csv | select account_uid | save temp.txt
+open combined.csv | select account_uid | as string | save temp.txt
+open combined.csv | select account_uid | as str | save temp.txt
+cat temp.txt
+rm temp.txt
+open combined.csv | select account_uid 
+open combined.csv | get account_uid | str join ","
+open combined.csv | get account_uid | str join "," | save temp.txt
+nvim .
+cat filtered_accounts.txt
+nvim .
+open filtered_accounts.csv
+xonsh
+let keys = (open filtered_accounts.csv | get account_uid)
+open filtered.csv | where account_uid in $keys 
+open filtered.csv
+open filtered.csv | where account_uid in $keys | final_list.csv
+open filtered.csv | where account_uid in $keys | open final_list.csv
+open filtered.csv | where account_uid in $keys | save final_list.csv
+nvim .
+:q
+open final_list.csv | select mobile
+open final_list.csv | select phone
+open final_list.csv | select phone | uniq
+nvim .
+open first_send.csv | to json | first_send.json
+open first_send.csv | to json | save first_send.json
+nvim .
+ls
+nvim .
+open combined.csv | where hospital_code == 'EHRC' | save combined_ehrc.csv
+open combined_ehrc.csv | get account_uid | str join ","
+open combined_ehrc.csv | get account_uid | str join '","'
+open combined_ehrc.csv | get account_uid | str join '","' | save temp.txt
+rm temp.txt
+open combined_ehrc.csv | get account_uid | str join '","' | save temp.txt
+nvim temp.txt
+ls
+tail -f filtered_accounts_ehrc.txt
+nvim .
+let keys = (open filtered_accounts_ehrc.txt.csv | get account_uid)
+let keys = (open filtered_accounts_ehrc.csv | get account_uid)
+open combined.csv | where ($it.account_uid in keys)
+open combined.csv | where account_uid in keys
+let keys = (open filtered_accounts_ehrc.csv | get account_uid)
+keys
+$keys
+open combined.csv | where account_uid in $keys
+open combined.csv | where account_uid in $keys | save ehrc_total.csv
+open ehrc_total.csv
+open ehrc_total.csv | uniq-by account_uid
+open ehrc_total.csv | uniq-by individual_uid
+open ehrc_total.csv | uniq-by mobile
+open ehrc_total.csv | uniq-by phone
+open combined.csv | where hospital_code == 'EHIN'
+open ehrc_total.csv | uniq-by phone
+open ehrc_total.csv | uniq-by phone | select account_uid phone | to json | save ehrc_only_cohort.json
+nvim ehrc_only_cohort.json
+ls
+open final_list.csv | uniq-by account_uid
+open final_list.csv | uniq-by phone
+open ehrc_only_cohort.json | sort-by account_uid
+let keys = (open ehrc_only_cohort.json | get account_uid)
+open ehrc_total.csv
+open ehrc_total.csv | uniq-by phone | save ehrc_total.csv
+open ehrc_total.csv | uniq-by phone | sort-by account_uid |save ehrc_total_sorted.csv
+nvim ehrc_total_sorted.csv
+ls
+open ehrc_total_sorted.csv | uniq-by phone
+open ehrc_total_sorted.csv 
+nvim .
+cd ..
+nvi m.
+nvim .
+open ehrc_total_sorted.csv 
+open ehrc_total_sorted.csv | uniq-by phone
+open ehrc_total_sorted.csv | uniq-by account_uid
+open ehrc_total_sorted.csv | uniq-by account_uid | sort-by account_uid | save --force ehrc_total_sorted.csv
+ls
+mkdir infinite_nudge
+open .
+cd infinite_nudge/
+ls
+nvim .
+open first_batch.csv 
+open first_batch.csv | select account_uid phone | to json | save first_batch.json
+nvim .
+cd ..
+nvim .
+open infinite_nudge/first_batch_sent.csv
+nvim .
+cd docs
+la
+ls
+open amazon_vouchers_wa_template.json
+nvim .
+cd ..
+opnen docs/amazon_vouchers_wa_template.json
+open docs/amazon_vouchers_wa_template.json
+open docs/amazon_vouchers_wa_template.json | where source == 'VERLOOP'
+open docs/amazon_vouchers_wa_template.json | where source == 'VERLOOP' | select template_id
+open docs/amazon_vouchers_wa_template.json | where source == 'VERLOOP' | select template_id | save verloop_templates.csv
+nvim .
+ls
+nvim .
+open docs/amazon_voucher_templates.csv | to json | save docs/amazon_voucher_templates.json
+nvim .
+cd infinite_blr_invites/
+ls
+open 2026-11-28_1700_free_past_visitor.csv
+open 2026-11-28_1700_free_past_visitor.csv | uniq-by mobile
+open 2026-11-28_1700_free_past_visitor.csv

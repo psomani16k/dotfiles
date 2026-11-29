@@ -1,0 +1,17 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "claudeCodeUsage": {
+      "repo": "https://github.com/titeya/dms-claudecode",
+      "commit": "20a936f20c4785647a8317c9f60e7b168ca25b5b"
+    },
+    "dmsLenovoBatterySettings": {
+      "repo": "https://github.com/neoscaler/dms-lenovo-battery-settings",
+      "commit": "60dc2e76ec14428b543807bf00982fc784fcfe35"
+    },
+    "obsidianSearch": {
+      "repo": "https://github.com/kmf/dms-obsidian-search",
+      "commit": "cffadc76d5d64af598e18cfe9c47bc28d493c8d1"
+    }
+  }
+}

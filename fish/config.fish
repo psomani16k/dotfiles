@@ -10,12 +10,11 @@ alias clear="echo 'Please use CTRL+L'"
 alias laude="/usr/local/bin/claude"
 
 # paths
-set PATH "$PATH:/home/parth/flutterSDK/bin"
 set PATH "$PATH:/opt/android-studio/bin"
-set PATH "$PATH:/home/parth/flutter/bin"
+set PATH "$PATH:/home/parth/fvm/default/bin"
+set PATH "$PATH:/home/parth/.pub-cache/bin"
 set PATH "$PATH:/home/parth/bin"
 set PATH "$PATH:/opt/gradle/bin"
-set PATH "$PATH:/home/parth/flutter/bin"
 set PATH "$PATH:/home/parth/.bun/bin"
 set PATH "$PATH:~/.nvm/versions/node/v18.20.8/bin"
 
