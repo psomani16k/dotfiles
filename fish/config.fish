@@ -28,8 +28,8 @@ set PATH "$PATH:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
 # starship init fish | source
 
 source ~/.cargo/env.fish
-source ~/.ssh/api_keys.fish
 source ~/.config/fish/theme.fish
+mise activate fish | source
 zoxide init fish | source
 
 # android build caching
