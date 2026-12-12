@@ -27,7 +27,10 @@ set PATH "$PATH:$ANDROID_HOME/emulator:$ANDROID_HOME/platform-tools"
 # starship
 # starship init fish | source
 
-source ~/.cargo/env.fish
+if not contains "$HOME/.cargo/bin/" $PATH
+  set -x PATH "$HOME/.cargo/bin" $PATH
+end
+
 source ~/.config/fish/theme.fish
 mise activate fish | source
 zoxide init fish | source
