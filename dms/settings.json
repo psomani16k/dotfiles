@@ -140,7 +140,7 @@
       "autoHide": false,
       "autoHideDelay": 250,
       "openOnOverview": false,
-      "visible": false,
+      "visible": true,
       "popupGapsAuto": true,
       "popupGapsManual": 4,
       "maximizeDetection": true,
@@ -256,5 +256,6 @@
   "motionEffect": 0,
   "reduceMotion": false,
   "animationDuration": 300,
-  "textRenderType": 1
+  "textRenderType": 1,
+  "matugenTemplateNeovim": false
 }
