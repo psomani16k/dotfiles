@@ -43,18 +43,6 @@ set -x EDITOR /usr/bin/nvim
 set -x USE_BAZEL_VERSION 8.7.0
 set -x JAVA_HOME /usr/lib/jvm/jre-25-openjdk
 
-# The following snippet is meant to be used like this in your fish configuration:
-if status is-interactive
-    # Maybe set ZELLIJ_AUTO_ATTACH / ZELLIJ_AUTO_EXIT
-    eval (zellij setup --generate-auto-start fish | string collect)
-end
-if not set -q ZELLIJ
-    zellij a
-    if test "$ZELLIJ_AUTO_EXIT" = true
-        kill $fish_pid
-    end
-end
-
 set -x GITLAB_HOME /srv/gitlab
 set -x MOZ_ENABLE_WAYLAND 1
 set -U fish_greeting ""

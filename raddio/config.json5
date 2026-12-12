@@ -2,6 +2,39 @@
   "ui": null,
   "stations": [
     {
+      "id": "new-zellij-session",
+      "metadata": {
+        "title": "New Zellij Session"
+      },
+      "behavior": {
+        "picker_type": "EntryBox",
+        "search_type": null,
+        "key_maps": [
+          {
+            "modifiers": "",
+            "key": "Enter",
+            "action": {
+              "ExecuteWithTypedInput": [
+                "zellij",
+                "attach",
+                "--create-background",
+                "{}"
+              ]
+            },
+            "replace_string": "{}",
+            "detached": false
+          }
+        ]
+      },
+      "ui": {
+        "constraints": {
+          "max_height": 3,
+          "max_width": 50
+        },
+        "colors": null
+      }
+    },
+    {
       "id": "zellij-rename-session",
       "metadata": {
         "title": "Rename Zellij Session"
@@ -175,6 +208,62 @@
                 "action",
                 "switch-session",
                 "{}"
+              ]
+            },
+            "replace_string": "{}",
+            "detached": false
+          }
+        ]
+      },
+      "ui": null
+    },
+    {
+      "id": "toolbox",
+      "metadata": {
+        "title": "Toolbox"
+      },
+      "behavior": {
+        "picker_type": {
+          "SingleChoice": {
+            "command": [
+              "podman",
+              "ps",
+              "-a",
+              "--filter",
+              "label=com.github.containers.toolbox=true",
+              "--format",
+              "{{.Names}}"
+            ],
+            "separator": "\n"
+          }
+        },
+        "search_type": "SubStringCaseInsensitive",
+        "key_maps": [
+          {
+            "modifiers": "CONTROL",
+            "key": "Enter",
+            "action": {
+              "ExecuteWithTypedInput": [
+                "sh",
+                "-c",
+                "toolbox create --image localhost/my-toolbox:45 \"$1\" && exec toolbox run -c \"$1\" /home/parth/.config/zellij/launch.sh",
+                "sh",
+                "{}"
+              ]
+            },
+            "replace_string": "{}",
+            "detached": false
+          },
+          {
+            "modifiers": "",
+            "key": "Enter",
+            "action": {
+              "ExecuteOnceAndExit": [
+                "toolbox",
+                "run",
+                "-c",
+                "{}",
+                "/home/parth/.config/zellij/launch.sh"
               ]
             },
             "replace_string": "{}",

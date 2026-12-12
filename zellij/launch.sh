@@ -10,9 +10,18 @@
 #
 # Sessions are never created unnamed: the only creation path is the raddio prompt.
 
+# kitty inherits the desktop session's PATH, which lacks mise's shims (zellij, fish).
+export PATH="$HOME/.local/share/mise/shims:$PATH"
+
+# Plain shell: fish if available, otherwise bash, so the terminal always opens.
+plain_shell() {
+    command -v fish >/dev/null && exec fish
+    exec bash
+}
+
 # Nested inside a zellij session already (e.g. a pane spawning a shell): don't recurse.
 if [ -n "$ZELLIJ" ]; then
-    exec fish
+    plain_shell
 fi
 
 # Name of the most recently opened *active* session (EXITED/resurrectable ones excluded).
@@ -37,4 +46,4 @@ if [ -n "$session" ]; then
 fi
 
 # Prompt was dismissed without naming a session: fall back to a plain shell.
-exec fish
+plain_shell

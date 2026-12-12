@@ -1,0 +1,10 @@
+[tools]
+btop = "latest"
+docker-cli = "latest"
+docker-compose = "latest"
+"github:fish-shell/fish-shell" = "latest"
+neovim = "latest"
+nu = "latest"
+ripgrep = "latest"
+syncthing = "latest"
+zellij = "latest"

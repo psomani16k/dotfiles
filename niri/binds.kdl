@@ -20,8 +20,8 @@ binds {
         spawn-sh "dms ipc call lock lock && sleep 1 && systemctl suspend"
     }
     // Quick launch programs
-    Mod+T hotkey-overlay-title="Open Terminal" {
-        spawn "kitty"
+    Mod+T hotkey-overlay-title="Open Toolbox" {
+        spawn "kitty" "/home/parth/.cargo/bin/raddio" "run" "toolbox"
     }
     Mod+Ctrl+O hotkey-overlay-title="Open Obsidian" {
         spawn "flatpak" "run" "md.obsidian.Obsidian"

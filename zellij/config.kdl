@@ -47,6 +47,9 @@ keybinds clear-defaults=true {
         bind "Alt i" {
             ToggleFloatingPanes
         }
+        bind "Ctrl Alt i" {
+            ToggleSessionCard
+        }
         bind "Ctrl Shift x" {
             SwitchToMode "scroll"
         }
