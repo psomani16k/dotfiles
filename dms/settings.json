@@ -1,0 +1,260 @@
+{
+  "currentThemeName": "dynamic",
+  "currentThemeCategory": "dynamic",
+  "customThemeFile": "/home/parth/.config/DankMaterialShell/themes/gruvboxMulti/theme.json",
+  "registryThemeVariants": {
+    "everforest": "soft",
+    "amoledBlack": {
+      "dark": {
+        "flavor": "black",
+        "accent": "coral"
+      }
+    },
+    "flexoki": "blue",
+    "gruvboxMulti": {
+      "dark": {
+        "flavor": "material-hard-dark",
+        "accent": "green"
+      }
+    }
+  },
+  "matugenScheme": "scheme-expressive",
+  "popupTransparency": 0.55,
+  "niriLayoutGapsOverride": 6,
+  "niriLayoutRadiusOverride": 10,
+  "niriLayoutBorderSize": 1,
+  "firstDayOfWeek": 1,
+  "clockFormat": "24h",
+  "barElevationEnabled": false,
+  "blurEnabled": true,
+  "sortAppsAlphabetically": true,
+  "useAutoLocation": true,
+  "networkPreference": "wifi",
+  "cursorSettings": {
+    "theme": "Adwaita",
+    "size": 27,
+    "niri": {
+      "hideWhenTyping": false,
+      "hideAfterInactiveMs": 5000
+    },
+    "hyprland": {
+      "hideOnKeyPress": false,
+      "hideOnTouch": false,
+      "inactiveTimeout": 0
+    },
+    "dwl": {
+      "cursorHideTimeout": 0
+    }
+  },
+  "fontFamily": "Montserrat",
+  "monoFontFamily": "FiraCode Nerd Font",
+  "fontWeight": 500,
+  "notepadShowLineNumbers": true,
+  "acMonitorTimeout": 900,
+  "acLockTimeout": 3600,
+  "acProfileName": "2",
+  "acPostLockMonitorTimeout": 1200,
+  "batteryMonitorTimeout": 180,
+  "batteryLockTimeout": 300,
+  "batteryProfileName": "0",
+  "batteryChargeLimit": 85,
+  "batteryNotifyChargeLimit": true,
+  "batteryLowThreshold": 25,
+  "lockBeforeSuspend": true,
+  "fadeToLockEnabled": false,
+  "terminalsAlwaysDark": true,
+  "muxType": "zellij",
+  "lockScreenPowerOffMonitorsOnLock": true,
+  "osdMediaPlaybackEnabled": true,
+  "powerMenuActions": [
+    "reboot",
+    "logout",
+    "poweroff",
+    "lock",
+    "suspend",
+    "restart",
+    "hibernate"
+  ],
+  "powerMenuDefaultAction": "suspend",
+  "barConfigs": [
+    {
+      "id": "default",
+      "name": "Main Bar",
+      "enabled": true,
+      "position": 1,
+      "screenPreferences": [
+        "all"
+      ],
+      "showOnLastDisplay": true,
+      "leftWidgets": [
+        {
+          "id": "workspaceSwitcher",
+          "enabled": true,
+          "workspaceColorMode": "primaryContainer"
+        },
+        "focusedWindow"
+      ],
+      "centerWidgets": [
+        "music",
+        "clock",
+        "weather",
+        {
+          "id": "dankPomodoroTimer",
+          "enabled": true
+        }
+      ],
+      "rightWidgets": [
+        "cpuUsage",
+        "memUsage",
+        "notificationButton",
+        "battery",
+        "controlCenterButton",
+        {
+          "id": "network_speed_monitor",
+          "enabled": true
+        },
+        {
+          "id": "claudeCodeUsage",
+          "enabled": true
+        }
+      ],
+      "spacing": 6,
+      "innerPadding": 6,
+      "bottomGap": 0,
+      "transparency": 1,
+      "widgetTransparency": 1,
+      "squareCorners": false,
+      "noBackground": false,
+      "gothCornersEnabled": false,
+      "gothCornerRadiusOverride": false,
+      "gothCornerRadiusValue": 12,
+      "borderEnabled": false,
+      "borderColor": "primary",
+      "borderOpacity": 1,
+      "borderThickness": 1,
+      "widgetOutlineEnabled": false,
+      "widgetOutlineColor": "primary",
+      "widgetOutlineOpacity": 1,
+      "widgetOutlineThickness": 1,
+      "fontScale": 1.15,
+      "autoHide": false,
+      "autoHideDelay": 250,
+      "openOnOverview": false,
+      "visible": true,
+      "popupGapsAuto": true,
+      "popupGapsManual": 4,
+      "maximizeDetection": true,
+      "shadowIntensity": 0,
+      "barInsetPadding": 4,
+      "followInterfaceStyle": false,
+      "widgetFollowInterfaceStyle": true
+    }
+  ],
+  "builtInPluginSettings": {
+    "dms_settings_search": {
+      "trigger": "?"
+    },
+    "dms_clipboard_search": {
+      "trigger": "cb"
+    },
+    "dms_power": {
+      "trigger": "pw"
+    },
+    "dms_qr_generator": {
+      "trigger": "qrg"
+    }
+  },
+  "launcherPluginVisibility": {
+    "obsidianSearch": {
+      "allowWithoutTrigger": false
+    }
+  },
+  "configVersion": 42,
+  "radiusStrength": 56,
+  "blurBorderEnabled": true,
+  "dockConfigs": [
+    {
+      "id": "dock",
+      "name": "Dock",
+      "enabled": false,
+      "screenPreferences": [
+        "all"
+      ],
+      "showOnLastDisplay": true,
+      "position": 1,
+      "mode": "compact",
+      "middleClickAction": "close",
+      "taskbarAlign": "center",
+      "widgetExpansion": "popout",
+      "iconSize": 40,
+      "spacing": 4,
+      "itemSpacing": 4,
+      "margin": 0,
+      "bottomGap": 0,
+      "transparency": 1,
+      "followInterfaceStyle": false,
+      "autoHide": false,
+      "smartAutoHide": false,
+      "useOverlayLayer": false,
+      "editOnRightClick": false,
+      "showOnFullscreen": false,
+      "openOnOverview": false,
+      "groupByApp": false,
+      "separatePinnedAndRunningApps": false,
+      "restoreSpecialWorkspaceOnClick": false,
+      "isolateDisplays": false,
+      "indicatorStyle": "circle",
+      "borderEnabled": false,
+      "borderColor": "surfaceText",
+      "borderOpacity": 1,
+      "borderThickness": 1,
+      "launcherEnabled": false,
+      "launcherLogoMode": "apps",
+      "launcherLogoCustomPath": "",
+      "launcherLogoColorOverride": "",
+      "launcherLogoSizeOffset": 0,
+      "launcherLogoBrightness": 0.5,
+      "launcherLogoContrast": 1,
+      "maxVisibleApps": 0,
+      "maxVisibleRunningApps": 0,
+      "showOverflowBadge": true,
+      "showTrash": false,
+      "trashFileManager": "default",
+      "trashCustomCommand": "",
+      "magnification": false,
+      "magnificationScale": 130,
+      "magnificationProfile": "parabolic",
+      "magnificationExpand": false,
+      "order": [],
+      "widgets": [
+        {
+          "id": "dock_launcher",
+          "widgetId": "dockLauncher",
+          "enabled": true
+        },
+        {
+          "id": "dock_apps",
+          "widgetId": "appsDock",
+          "enabled": true
+        },
+        {
+          "id": "dock_trash",
+          "widgetId": "dockTrash",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "modalAnimationDuration": 0,
+  "blurBorderSeeded": true,
+  "dmsWindowsFloatingSeeded": [
+    "niri"
+  ],
+  "wallpaperBackgroundColorMode": "black",
+  "fontScale": 1.15,
+  "springBounce": 0,
+  "motionEffect": 0,
+  "reduceMotion": false,
+  "animationDuration": 300,
+  "textRenderType": 1
+}
