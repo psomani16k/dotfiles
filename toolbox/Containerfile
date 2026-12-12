@@ -1,0 +1,2 @@
+FROM registry.fedoraproject.org/fedora-toolbox:45
+RUN echo "max_parallel_downloads=10" >> /etc/dnf/dnf.conf
