@@ -21,7 +21,7 @@ binds {
     }
     // Quick launch programs
     Mod+T hotkey-overlay-title="Open Toolbox" {
-        spawn "kitty" "/home/parth/.cargo/bin/raddio" "run" "toolbox"
+        spawn "kitty" "toolbox" "run" "zellij" "a" "-c" "main"
     }
     Mod+Ctrl+O hotkey-overlay-title="Open Obsidian" {
         spawn "flatpak" "run" "md.obsidian.Obsidian"
