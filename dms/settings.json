@@ -248,7 +248,8 @@
   "modalAnimationDuration": 0,
   "blurBorderSeeded": true,
   "dmsWindowsFloatingSeeded": [
-    "niri"
+    "niri",
+    "mango"
   ],
   "wallpaperBackgroundColorMode": "black",
   "fontScale": 1.15,
@@ -257,5 +258,9 @@
   "reduceMotion": false,
   "animationDuration": 300,
   "textRenderType": 1,
-  "matugenTemplateNeovim": false
+  "matugenTemplateNeovim": false,
+  "matugenTemplateAlacritty": true,
+  "matugenSpec": "dms",
+  "matugenSourceMode": "dominant",
+  "matugenContrast": 0.53
 }
