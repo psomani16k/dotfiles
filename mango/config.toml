@@ -8,13 +8,27 @@ XDG_SESSION_TYPE = "wayland"
 
 [global]
 
+# Blur behind transparent windows and DMS popups/bars. blur_optimized blurs a
+# cached wallpaper rather than the windows underneath, which is far cheaper.
+blur = 1
+blur_layer = 1
+blur_optimized = 1
+# Strength: radius is the spread, each extra pass roughly doubles it
+blur_params_radius = 8
+blur_params_num_passes = 3
+
+# ./binds.toml replaces ./dms/binds.conf; sourcing both makes the keys conflict.
 source = [
-    "binds.conf",
+    "./binds.toml",
     "./dms/colors.conf",
     "./dms/layout.conf",
     "./dms/cursor.conf",
     "./dms/input.conf",
     "./dms/outputs.conf",
     "./dms/windowrules.conf",
-    "./dms/binds.conf",
 ]
+
+# Keep the screen sharp while selecting a screenshot region
+[[rule.layer_rule]]
+no_blur = 1
+layer_name = "^(dms-selection-overlay|dms-screenshot.*|selection)$"

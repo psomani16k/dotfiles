@@ -1,31 +1,31 @@
 [colors.primary]
-background = '#120d08'
+background = '#130d0a'
 foreground = '#ffffff'
 
 [colors.selection]
 text = '#ffffff'
-background = '#a46700'
+background = '#b65b33'
 
 [colors.cursor]
-text = '#120d08'
-cursor = '#ffb961'
+text = '#130d0a'
+cursor = '#ffb598'
 
 [colors.normal]
-black   = '#120d08'
-red     = '#ff5c51'
-green   = '#7aff61'
-yellow  = '#ffe151'
-blue    = '#f2a23e'
-magenta = '#a46700'
-cyan    = '#ffb961'
-white   = '#fff7ec'
+black   = '#130d0a'
+red     = '#ff7772'
+green   = '#97ff7f'
+yellow  = '#ffe572'
+blue    = '#f29d7c'
+magenta = '#b65b33'
+cyan    = '#ffb598'
+white   = '#fff4ef'
 
 [colors.bright]
-black   = '#413d36'
-red     = '#ff9088'
-green   = '#a2ff90'
-yellow  = '#ffec90'
-blue    = '#ffc378'
-magenta = '#ffce90'
-cyan    = '#ffdfb7'
-white   = '#fffcf7'
+black   = '#423d3a'
+red     = '#ffa29f'
+green   = '#b6ffa5'
+yellow  = '#ffeea5'
+blue    = '#ffc0a7'
+magenta = '#ffcbb6'
+cyan    = '#ffddd0'
+white   = '#fffaf8'
