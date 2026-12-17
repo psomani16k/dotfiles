@@ -105,6 +105,11 @@ keymap.set("n", "<leader>ll", function() vim.lsp.buf.signature_help({ border = "
   { desc = "Signature Help" })
 keymap.set("n", "<leader>er", function() vim.diagnostic.open_float({ border = "double" }) end,
   { desc = "Show the error message" })
+keymap.set("n", "<leader>td", function() require("telescope.builtin").diagnostics() end,
+  { desc = "Telescope all diagnostics" })
+keymap.set("n", "<leader>te", function()
+  require("telescope.builtin").diagnostics({ severity = vim.diagnostic.severity.ERROR })
+end, { desc = "Telescope error diagnostics" })
 
 -- csv
 keymap.set("n", "<leader>cv", "<cmd>CsvViewToggle delimiter=, quote_char=' comment=# display_mode=border <CR>",
