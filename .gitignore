@@ -35,5 +35,7 @@
 !/toolbox/
 !/television/
 !/television/**
+!/firefox/
+!/firefox/**
 /DankMaterialShell/plugins/
 /hypr/*.pre-migration

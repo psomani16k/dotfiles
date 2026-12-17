@@ -140,7 +140,7 @@
       "autoHide": false,
       "autoHideDelay": 250,
       "openOnOverview": false,
-      "visible": false,
+      "visible": true,
       "popupGapsAuto": true,
       "popupGapsManual": 4,
       "maximizeDetection": true,
@@ -262,5 +262,7 @@
   "matugenTemplateAlacritty": true,
   "matugenSpec": "dms",
   "matugenSourceMode": "dominant",
-  "matugenContrast": 0.53
+  "matugenContrast": 0.53,
+  "matugenTemplateFirefox": true,
+  "displayShowDisconnected": false
 }
